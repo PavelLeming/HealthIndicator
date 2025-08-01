@@ -3,21 +3,21 @@ using UnityEngine.Events;
 
 public class Health : MonoBehaviour
 {
-    [SerializeField] private float _maxHealth;
-    [SerializeField] private float _healthPoints;
+    [SerializeField] private float _maxValue;
+    [SerializeField] private float _value;
 
     public event UnityAction Death;
 
-    public float MaxHealth => _maxHealth;
-    public float HealthPoints => _healthPoints;
+    public float MaxValue => _maxValue;
+    public float Value => _value;
 
     public void TakeDamage(float damage)
     {
         if (damage >= 0)
         {
-            _healthPoints -= damage;
+            _value -= damage;
 
-            if (_healthPoints < 0)
+            if (_value < 0)
             {
                 Death?.Invoke();
             }
@@ -28,13 +28,13 @@ public class Health : MonoBehaviour
     {
         if (healthRecover >= 0)
         {
-            if (_healthPoints + healthRecover > _maxHealth)
+            if (_value + healthRecover > _maxValue)
             {
-                _healthPoints = _maxHealth;
+                _value = _maxValue;
             }
             else
             {
-                _healthPoints += healthRecover;
+                _value += healthRecover;
             }
         }
     }
