@@ -4,9 +4,20 @@ using UnityEngine;
 public class HealthText : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI _text;
+    [SerializeField] private Health _health;
 
-    public void ChangeValue(float health, float maxHealth)
+    private void OnEnable()
     {
-        _text.text = $"{health}/{maxHealth}";
+        _health.ValueChanged += ChangeValue;
+    }
+
+    private void OnDisable()
+    {
+        _health.ValueChanged -= ChangeValue;
+    }
+
+    public void ChangeValue()
+    {
+        _text.text = $"{_health.Value}/{_health.MaxValue}";
     }
 }

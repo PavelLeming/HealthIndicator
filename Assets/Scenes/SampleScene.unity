@@ -226,6 +226,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _slider: {fileID: 268436188}
+  _health: {fileID: 963194229}
 --- !u!1 &280201779
 GameObject:
   m_ObjectHideFlags: 0
@@ -778,9 +779,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _restoreHealthButton: {fileID: 1993990079}
-  _slider: {fileID: 1352736946}
-  _smoothSlider: {fileID: 268436189}
-  _text: {fileID: 1748960608}
   _health: {fileID: 963194229}
 --- !u!114 &963194231
 MonoBehaviour:
@@ -795,9 +793,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _takeDamageButton: {fileID: 792951160}
-  _slider: {fileID: 1352736946}
-  _smoothSlider: {fileID: 268436189}
-  _text: {fileID: 1748960608}
   _health: {fileID: 963194229}
 --- !u!1 &994718927
 GameObject:
@@ -1114,6 +1109,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _slider: {fileID: 1352736945}
+  _health: {fileID: 963194229}
 --- !u!1 &1429417237
 GameObject:
   m_ObjectHideFlags: 0
@@ -1484,6 +1480,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _text: {fileID: 1748960606}
+  _health: {fileID: 963194229}
 --- !u!1 &1983814470
 GameObject:
   m_ObjectHideFlags: 0
